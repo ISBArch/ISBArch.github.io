@@ -11,7 +11,7 @@ sidebar_link: true
 </div>
 
 
-<img align="right" width="200" src="/assets/images/ISBA11/save_the_date.jpg">
+<img align="right" width="200" src="/assets/images/ISBA11/isba11_logo.jpg">
 <b>[ISBA11](https://www.isba11.com)</b>,   University of Torino, Italy, August 26-29, 2025
  
 - <b>Organizing Committee:</b> Beatrice Demarchi, Rosa Boano, Sergio Favero Longo, Sarah Sandron, Maria Codlin, Rivka Chasan, Jan Dekker, Camilla Mazzucato, Katerina Carlotta Koukzelas, Carmen Dominguez-Castillo, Meaghan Mackie, Marlisa Mazzola, Ramazan Parmaksiz, Rosina Leone, Alessio Palmisano, Dominique Scalarone, Monica Gulmini, Federica Dal Bello, Serena Arpaia, Evdokia Tema, Alessandro Lo Giudice, Elisa Panero, Alessia Monticone
