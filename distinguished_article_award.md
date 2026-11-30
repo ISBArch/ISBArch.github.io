@@ -22,6 +22,17 @@ Please use this form to submit your nomination.
 
 ## Past Distinguished Publication Prize Winners
 
+### 2025 - ISBA11
+
+<img align="left" style="margin-right: 10px;border-radius: 50%;" width="110" src="/assets/images/profile_pictures/LOPOPOLO_Maria.jpeg">
+<b>Maria Lopopolo, Charlotte Avanzi, Nicolás Rascovan
+</b>, Institut Pasteur, Université Paris Cité, CNRS, Colorado State University <br>
+<i>Maria Lopopolo et al. ,Pre-European contact leprosy in the Americas and its current persistence.Science389,eadu7144(2025). <a href="https://doi.org/10.1126/science.adu7144">https://doi.org/10.1126/science.adu7144</a></i>
+<br clear="left">
+
+
+
+
 ### 2023 - ISBA10
 
 <img align="left" style="margin-right: 10px;border-radius: 50%;" width="110" src="/assets/images/profile_pictures/POSTH_Cosimo.jpg">
