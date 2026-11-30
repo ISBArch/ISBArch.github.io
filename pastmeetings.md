@@ -13,12 +13,10 @@ sidebar_link: true
 
 <img align="right" width="200" src="/assets/images/ISBA11/save_the_date.jpg">
 <b>[ISBA11](https://www.isba11.com)</b>,   University of Torino, Italy, August 26-29, 2025
-
-
  
-<!-- <b>Organizing Committee:</b> Mari Tõrv, Mait Metspalu, Biancamaria Bonucci, Meriam Guellil, Meriam Guellil, Kadri Irdt, Marcel Keller, Aivar Kriiska, Alena Kushniarevich, Alessandra Morrone, Ester Oras, Toni de Dios Martínez, Lehti Saag, Stefania Sasso, Tina Saupe, Christiana Lyn Scheib, Kristiina Tambets, Olga Utevska
-- <b>Keynote Speakers:</b> Anne Stone, Carl Heron (feat. Ian Barnes and Oliver Craig)
-- [Conference program](/assets/documents/ISBA10/ISBA_10_program.pdf) & [Abstract](/assets/documents/ISBA10/ISBA10_Abstract_Book.pdf). -->
+- <b>Organizing Committee:</b> Beatrice Demarchi, Rosa Boano, Sergio Favero Longo, Sarah Sandron, Maria Codlin, Rivka Chasan, Jan Dekker, Camilla Mazzucato, Katerina Carlotta Koukzelas, Carmen Dominguez-Castillo, Meaghan Mackie, Marlisa Mazzola, Ramazan Parmaksiz, Rosina Leone, Alessio Palmisano, Dominique Scalarone, Monica Gulmini, Federica Dal Bello, Serena Arpaia, Evdokia Tema, Alessandro Lo Giudice, Elisa Panero, Alessia Monticone
+- <b>Keynote Speakers:</b> Joanna Brück, Cristina Valdiosera, Shinya Shoda, Enrico Cappellini, Judy Sealy
+- [Conference program](/assets/documents/ISBA11/Final-ISBA-Complete-Programme-19.8.pdf) & [Abstract](/assets/documents/ISBA11/ISBA11-abstract-book-30.10.25.pdf). 
 
 <img align="right" width="200" src="/assets/images/logos/ISBA10-logo.png">
 <b>[ISBA10](https://isba10.ut.ee/)</b>, University of Tartu, Estonia, September 13-16, September, 2023
