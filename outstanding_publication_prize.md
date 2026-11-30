@@ -25,7 +25,7 @@ Please use this form to submit your nomination.
 
 ## Past Outstanding Student Publication Prize Winners
 
-### 2023 - ISBA10
+### 2025 - ISBA11
 
 
 <img align="left" style="margin-right: 10px;border-radius: 50%;" width="110" src="/assets/images/profile_pictures/SALEM_Nada.jpg">
