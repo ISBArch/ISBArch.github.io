@@ -12,7 +12,7 @@ sidebar_link: true
 
 
 <img align="right" width="200" src="/assets/images/ISBA11/save_the_date.jpg">
-<b>[ISBA10](https://www.isba11.com)</b>,   University of Torino, Italy, August 26-29, 2025
+<b>[ISBA11](https://www.isba11.com)</b>,   University of Torino, Italy, August 26-29, 2025
 
 
  
